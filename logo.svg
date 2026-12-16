@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#4d0000"/>
+      <stop offset="1" stop-color="#150000"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="38" fill="url(#bg)"/>
+  <circle cx="120" cy="104" r="63" fill="#e11d2e" stroke="#ff7777" stroke-width="5"/>
+  <rect x="79" y="76" width="82" height="58" rx="18" fill="#1a0000"/>
+  <circle cx="103" cy="103" r="8" fill="#fff"/>
+  <circle cx="137" cy="103" r="8" fill="#fff"/>
+  <path d="M101 120q19 15 38 0" fill="none" stroke="#ffaaaa" stroke-width="5" stroke-linecap="round"/>
+  <path d="M120 42V28m-8 0h16M70 97H57m126 0h-13" fill="none" stroke="#ffd700" stroke-width="6" stroke-linecap="round"/>
+  <text x="120" y="194" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">MINDWARE</text>
+</svg>
